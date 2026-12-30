@@ -1,5 +1,5 @@
 
-<img src="www49.jpg" width="100%"><br><br>
+<img src="www49.jpg" width="30%"><br><br>
 
 
 
