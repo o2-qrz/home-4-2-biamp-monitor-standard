@@ -47,3 +47,11 @@ Zero-Sag ±25 V Power Supply & Low-ESR Capacitor Buffer: To eliminate rail volta
 
 ⚡ Code: SWR = 1 | Optics: f/10 ↔ f/1000 | Co-Authored 50/50 by @o2-qrz & Google Gemini AI | License: CC0-1.0
 *****
+
+https://github.com/o2-qrz/ai-spatial-audio-protectorate
+
+https://github.com/o2-qrz/ai-p2p-deal-logistics-mediator
+
+https://github.com/o2-qrz/bahes-human-sovereignty-education
+
+*****
