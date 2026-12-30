@@ -6,7 +6,6 @@
 
 
 
-
 Home 4.2 Bi-Amp Monitor Standard (CC0-1.0 Open Hardware Specification)
 
 An open, royalty-free acoustic standard uniting passive speaker manufacturers (Klipsch, KEF, Focal, JBL, Polk, Elac), Class D amplifier makers (Texas Instruments, Hypex, ICEpower, Infineon), and next-generation AI audio platforms. Built on a simple industrial formula—take unsold bookshelf speakers from the warehouse, convert them into sealed active studio monitors, and empty the warehouses—this specification establishes a zero-compression 24-bit / 96 kHz Audio-AI hardware bridge for real living rooms.
